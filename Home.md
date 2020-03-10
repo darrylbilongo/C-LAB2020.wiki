@@ -1,7 +1,9 @@
 # Nom du projet: *C-Lab*
 
->* [Membres du groupe](https://github.com/David-Aires/GreenR/wiki/Membres-du-groupe)
+>* [Membres du groupe](https://github.com/darrylbilongo/C-LAB2020/wiki/Membres-du-groupe)
 
->* [Description du Projet](https://github.com/David-Aires/GreenR/wiki/Description-du-Projet)
+>* [Description du Projet](https://github.com/darrylbilongo/C-LAB2020/wiki/Description-du-Projet)
 
->* [User Stories](https://github.com/David-Aires/GreenR/wiki/Users-Stories)
+>* [Comparaison et Technologies utilisées](https://github.com/darrylbilongo/C-LAB2020/wiki/Comparaison-et-Technologies-Utilis%C3%A9es)
+
+>* [User Stories](https://github.com/darrylbilongo/C-LAB2020/wiki/Users-Stories)
