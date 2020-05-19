@@ -16,8 +16,13 @@ Nous avons décidé de nous lancer sur du React pour plusieurs raisons.
 ## mySQL
 Le serveur de base de données MySQL est la base de données Open Source la plus populaire. La partie "SQL" de MySQL signifie "Strutured Query Language", qui est un langage interactif et de programmation standard pour obtenir des informations et mettre à jour une base de données. MySQL est un système de gestion de bases de données relationnelles. Il est distribué sous une double licence GPL et propriétaire.
 
+MySQL n’est pas adapté au systèmes de grandes tailles. Etant donné notre projet, nous n’avons pas besoin de stocker énormément de données. MySQL peut donc nous suffire. De plus, nous avons besoin de masquer les données sensibles (comme le mot de passe de l’utilisateur), MariaDB ne permet pas cela. Pour terminer, certains membres du groupe, ont des facilités avec MySQL, cela nous permet donc de ne pas trop s’attarder sur l’apprentissage de MariaDB et donc, de gagner du temps.
+
 ## MongoDB
 MongoDB est une base de données open source qui utilise un modèle de données orienté document. MongoDB est l'un des nombreux types de bases de données qui se posent au milieu des années 2000 sous la bannière NoSQL. Au lieu d'utiliser des tables et des lignes comme dans les bases de données relationnelles, MongoDB est construit sur une architecture de collections et de documents. Les documents comprennent des ensembles de paires clé-valeur et sont l'unité de base de données dans MongoDB. Les collections contiennent des ensembles de documents et fonctionnent comme l'équivalent des tables de base de données relationnelles.
+
+## MariaDB
+MariaDB possède 12 nouveaux moteurs de stockage que MySQL n’a pas. De plus, MariaDB est plus rapide et plus performant que MySQL. L’INSERT de MariaDB s’effectue 24% plus vite que celui celui de MySQL standart. MariaDB est livré avec de nouvelles fonctionnalités et extension telles que JSON, KILL et WITH. Cependant, MySQL autorise le masquage des données et a des colonnes dynamique contrairement à MariaDB.
 
 ## Notre Choix 
 Nous avons décidé de nous lancer sur du mySQL :
