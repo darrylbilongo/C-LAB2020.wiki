@@ -1,5 +1,4 @@
-**1) En tant qu’utilisateur, je veux pouvoir rechercher facilement des créateurs suivant leur rôle.
-**
+**1) En tant qu’utilisateur, je veux pouvoir rechercher facilement des créateurs suivant leur rôle.**
 > **Description :** Lorsqu'on clique sur le lien de catalogue une liste des utilisateurs doivent être fournies au client.
 > Utilisation d'un catalogue dans lequel l'utilisateur peut voir les différentes personnes avec qui il peut collaborer ( Les autres utilisateurs ).
 Il faudra ajouter un sélecteur contenant les différents rôles et un bouton pour valider la recherche (Voir frame). La recherche sera donc associé à une fonction de tri sur base des rôles.
