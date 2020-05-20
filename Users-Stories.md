@@ -1,22 +1,19 @@
 **1) En tant qu’utilisateur, je veux pouvoir rechercher facilement des créateurs suivant leur rôle.**
 > **Description :** Lorsqu'on clique sur le lien de catalogue une liste des utilisateurs doivent être fournies au client.
-> Utilisation d'un catalogue dans lequel l'utilisateur peut voir les différentes personnes avec qui il peut collaborer ( Les autres utilisateurs ).
-Il faudra ajouter un sélecteur contenant les différents rôles et un bouton pour valider la recherche (Voir frame). La recherche sera donc associé à une fonction de tri sur base des rôles.
-Les données de l'utilisateur affichées dans le catalogue seront le nom, prénom, rôle et le nombre de collaborations.
-
-On peut recupérer les données d'un utilisateur sur le endpoint : /users/:id ( GET )
-
-cette requêtes renvoie toutes les données de l'utilisateur : 
-
-{
-    id 
-    first_name,
-    last_name,
-    email,
-    password,
-    role:,
-    description
-}
+> Utilisation d'un catalogue dans lequel l'utilisateur peut voir les différentes personnes avec qui il peut collaborer ( Les autres utilisateurs ).  
+Il faudra ajouter un sélecteur contenant les différents rôles et un bouton pour valider la recherche (Voir frame). La recherche sera donc associé à une fonction de tri sur base des rôles.  
+Les données de l'utilisateur affichées dans le catalogue seront le nom, prénom, rôle et le nombre de collaborations.  
+> On peut recupérer les données d'un utilisateur sur le endpoint : /users/:id ( GET )  
+>cette requêtes renvoie toutes les données de l'utilisateur :  
+> {  
+>     id   
+>     first_name,  
+>     last_name,  
+>     email,  
+>     password,  
+>     role:,  
+>     description  
+> }
 
 > **Critères de réussite :**
 >* Présence du sélecteur et du bouton 
@@ -29,9 +26,9 @@ cette requêtes renvoie toutes les données de l'utilisateur :
 > **Description :** 
 Ajouter bouton "Voir profil" dans le "Catalogue"(Voir user story #1) sur chaque personne figurant dans celui-ci. 
 Ce bouton doit se situer dans la même ligne que les informations "vitrines" des utilisateurs. Le bouton doit rediriger vers le profil de la personne décrite par les informations de la même ligne que le bouton.
-Il faudra utiliser l'id de l'utilisateur comme paramètre de la page /profile/:id
-Il faudra ensuite afficher les informations de l'utilisateur après les avoir récupérés via l'API
-Adresse : GET /users/:id
+Il faudra utiliser l'id de l'utilisateur comme paramètre de la page /profile/:id  
+Il faudra ensuite afficher les informations de l'utilisateur après les avoir récupérés via l'API  
+Adresse : GET /users/:id  
 
 
 > **Critères de réussite :**
@@ -43,7 +40,8 @@ Adresse : GET /users/:id
   
 
 **3) En tant qu’utilisateur, j’aimerais m’inscrire afin de pouvoir posséder un compte utilisateur afin de pouvoir être visible sur le long terme.**
-> **Description :** En tant qu'utilisateur, il faut pouvoir s'inscrire afin d'apparaître dans le catalogue et de pouvoir le feuilleter. Lors de l'inscription, il faudra indiquer le nom, le prénom, le rôle dans la musique, l'adresse mail, le mot de passe. De plus, à l'inscription, une note par défaut sera attribuée à l'utilisateur ( la même pour tout le monde au début ).
+> **Description :** En tant qu'utilisateur, il faut pouvoir s'inscrire afin d'apparaître dans le catalogue et de pouvoir le feuilleter. Lors de l'inscription, il faudra indiquer le nom, le prénom, le rôle dans la musique, l'adresse mail, le mot de passe.  
+De plus, à l'inscription, une note par défaut sera attribuée à l'utilisateur ( la même pour tout le monde au début ).
 Lorsque l'inscription est finie, l'utilisateur doit-être redirigé vers la page de login.
 
 > **Critères de réussite :**
@@ -51,8 +49,9 @@ Lorsque l'inscription est finie, l'utilisateur doit-être redirigé vers la page
 >* Pouvoir définir son Mot de Passe
 
 **4) En tant qu'utilisateur, je souhaite avoir accès à mon profil, afin de voir mes informations.**
-> **Description :** Chaque utilisateur doit avoir sa page de profil et y voir ses informations. Tels que son nom, prénom, rôle, email et sa description. Le profil doit être accessible grâce à la barre de navigation.
-Le page de profil doit afficher les informations de l'user grâce à l'id rentré en paramètre dans l'url. Donc il faut donc que lorsqu'on clique sur Profil dans navigation, l'id entré en paramètre soit celui de la personne connecté. Grâce à cela on pourra utiliser le component profil pour la user stories du catalogue.
+> **Description :** Chaque utilisateur doit avoir sa page de profil et y voir ses informations. Tels que son nom, prénom, rôle, email et sa description. Le profil doit être accessible grâce à la barre de navigation.  
+Le page de profil doit afficher les informations de l'user grâce à l'id rentré en paramètre dans l'url. Donc il faut donc que lorsqu'on clique sur Profil dans navigation, l'id entré en paramètre soit celui de la personne connecté.  
+Grâce à cela on pourra utiliser le component profil pour la user stories du catalogue.
 
 > **Critères de réussite :**
 >* Page de profil créer avec les informations de l'utilisateur 
@@ -108,10 +107,10 @@ Le page de profil doit afficher les informations de l'user grâce à l'id rentr�
 **19) En tant que propriétaire d’un lieu, j’aimerais émettre mes règles sur ma propriété.**  
 
 **20) En tant qu'utilisateur j'aimerai pouvoir démarrer un chat avec un utilisateur avec lequel je souhaite collaborer afin de pouvoir rentrer en contact avec celui-ci.**  
-> **Description :** L'utilisateur devra pouvoir envoyer des messages à un autre utilisateur dans le but de le contacter pour avoir plus d'informations sur l'utilisateur.
-Il faudra implémenter un  chat ( ou messagerie ) avec un système de sockets ( Socket.io par exemple ) entre back-end en Node js et le front-end en React
-Pour pouvoir garder un historique des conversations, chaque message devra être conservé en base de données dans une table "messages" faisant correspondre les differents messages aux ids des envoyeurs et des destinataires. 
-Lien api : /messages/
+> **Description :** L'utilisateur devra pouvoir envoyer des messages à un autre utilisateur dans le but de le contacter pour avoir plus d'informations sur l'utilisateur.  
+Il faudra implémenter un  chat ( ou messagerie ) avec un système de sockets ( Socket.io par exemple ) entre back-end en Node js et le front-end en React  
+Pour pouvoir garder un historique des conversations, chaque message devra être conservé en base de données dans une table "messages" faisant correspondre les differents messages aux ids des envoyeurs et des destinataires.   
+Lien api : /messages/  
 Documentation de l'api : /api-docs/
 
 > **Critères de réussite :**
