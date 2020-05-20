@@ -4,6 +4,19 @@
 Il faudra ajouter un sélecteur contenant les différents rôles et un bouton pour valider la recherche (Voir frame). La recherche sera donc associé à une fonction de tri sur base des rôles.
 Les données de l'utilisateur affichées dans le catalogue seront le nom, prénom, rôle et le nombre de collaborations.
 
+On peut recupérer les données d'un utilisateur sur le endpoint : /users/:id ( GET )
+
+cette requêtes renvoie toutes les données de l'utilisateur : 
+
+{
+    id 
+    first_name,
+    last_name,
+    email,
+    password,
+    role:,
+    description
+}
 
 > **Critères de réussite :**
 >* Présence du sélecteur et du bouton 
