@@ -5,7 +5,7 @@
 * [Bilongo Darryl](mailto:d.bilongo@students.ephec.be)
 * [Bouquoyoue Bilel](mailto:b.bouquoyoue@students.ephec.be)
 
-Pour visualiser les workshops auquel les différents membres du groupe ont assisté, [cliquez ici](https://github.com/darrylbilongo/C-LAB2020/wiki/Membres-du-groupe)
+Pour visualiser les workshops auquel les différents membres du groupe ont assisté, [cliquez ici](https://github.com/darrylbilongo/C-LAB2020/wiki/Groupe)
 
 ## Besoin du Client  
 
