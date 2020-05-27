@@ -5,8 +5,10 @@ Lorsque l'inscription est finie, l'utilisateur doit-être redirigé vers la page
 
 > **Critères de réussite :**
 >* Accéder au fonctionnalité du site
->* Pouvoir définir son Mot de Passe  
-
+>* Pouvoir définir son Mot de Passe 
+  
+![image](https://user-images.githubusercontent.com/45404921/83055907-cae62980-a054-11ea-95e2-8043660029f8.png)
+ 
 **2) En tant qu’utilisateur, je veux pouvoir rechercher facilement des créateurs suivant leur rôle.**
 > **Description :** Lorsqu'on clique sur le lien de catalogue une liste des utilisateurs doivent être fournies au client.
 > Utilisation d'un catalogue dans lequel l'utilisateur peut voir les différentes personnes avec qui il peut collaborer ( Les autres utilisateurs ).  
@@ -29,7 +31,7 @@ Les données de l'utilisateur affichées dans le catalogue seront le nom, préno
 >* Afficher catalogue
 >* Fonction Tri
 
-
+![image](https://user-images.githubusercontent.com/45404921/83056023-f8cb6e00-a054-11ea-8392-2ac7e5fb77a5.png)
 
 **3) En tant qu'utilisateur, je souhaite pouvoir accéder au profil de la personne qui m’intéresse lorsque je parcours le catalogue.**
 > **Description :** 
@@ -39,10 +41,11 @@ Il faudra utiliser l'id de l'utilisateur comme paramètre de la page /profile/:i
 Il faudra ensuite afficher les informations de l'utilisateur après les avoir récupérés via l'API  
 Adresse : GET /users/:id  
 
-
 > **Critères de réussite :**
 >* Ajout du bouton sur chaque ligne d'informations d'utilisateur ( dans le catalogue ).
 >* Bouton redirigeant vers le profil indiqué.
+
+![image](https://user-images.githubusercontent.com/45404921/83056075-113b8880-a055-11ea-8c91-28895b31c32a.png)
 
 **4) En tant qu'utilisateur j'aimerai pouvoir démarrer un chat avec un utilisateur avec lequel je souhaite collaborer afin de pouvoir rentrer en contact avec celui-ci.**  
 > **Description :** L'utilisateur devra pouvoir envoyer des messages à un autre utilisateur dans le but de le contacter pour avoir plus d'informations sur l'utilisateur.  
