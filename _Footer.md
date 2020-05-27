@@ -7,7 +7,7 @@ Contact:
 
 Links:
 ======
-* [Site Web](https://luncpcs.cluster029.hosting.ovh.net)
+* [Site Web](http://51.178.40.150:3000/)
 * [GitHub](https://github.com/darrylbilongo/C-LAB2020)
 * [Trello](https://trello.com/b/EB6IE7j5/c-lab)
 * [WIKI](https://github.com/darrylbilongo/C-LAB2020/wiki)
