@@ -12,4 +12,4 @@ Chaque membre du groupe ayant accès au trello. Il nous a permit de mettre dans 
 ![trello ](https://user-images.githubusercontent.com/45404921/83054349-92dde700-a052-11ea-8adb-35c79c299cc6.png)
 
 
-Notre Trello nous a permis de répertorié tout notre backlog, les fonctionnalités "développeur" et les tâches admnistratives.
+Notre Trello nous a permis de répertorier tout notre backlog, les fonctionnalités "développeur" et les tâches admnistratives.
