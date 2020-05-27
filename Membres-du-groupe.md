@@ -4,7 +4,7 @@
 
 ***
 
-**Workshop**
+## **Workshop**
 * **Souhaib:**
 1. Front-End:React
 2. Back-End: Node.js,PHP,Symfony
@@ -20,3 +20,23 @@
 2. Back-End: Node.js,PHP,Symfony
 3. Git
 
+## Outils utilisés et Collaboration
+
+Pour la mise en place de notre site web, nous avons décidés de partir sur les besoins du client et créer le site en fonction des besoins importants en priorité. 
+
+### Trello  
+
+Trello a été pour nous un tableau où nous listions les différentes tâches que nous classions dans différentes colonnes en fonctions de leur état
+* User Stories - To Do
+* To Do
+* In Progress
+* Testing
+* User Storie - Done
+* Done
+* Bug **(Cette colonne, rarement utilisé, permettait en cas de problème immobilisant un membre du groupe, de prévenir le reste du groupe par l'envoi d'un mail de la tâche qui pose problème et qu'il fallait absolument la régler)**
+
+![trello ](https://user-images.githubusercontent.com/45404921/83054349-92dde700-a052-11ea-8adb-35c79c299cc6.png)
+
+Nous avons également créé un chat sur discord nous permettant de nous parler en direct, faire des partages d'écrans et travailler ensemble durant ce projet.
+
+Parfois une simple messagerie faisait l'affaire, c'est pourquoi nous discutions principalement sur Messenger. Etant une application que nous utilisons assez régulièrement, même sur smartphone, nous savions que nous pouvions parler dessus et recevoir en très peu de temps une réponse.
