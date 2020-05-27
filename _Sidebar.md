@@ -4,6 +4,41 @@
 
 * [Groupe](https://github.com/darrylbilongo/C-LAB2020/wiki/Groupe)
 
-* [Comparaison et Technologies utilisées](https://github.com/darrylbilongo/C-LAB2020/wiki/Comparaison-et-Technologies-Utilis%C3%A9es)
+* [Conclusions Personnelles]()
+
+# Analyse
+
+* [Besoin Client](https://github.com/darrylbilongo/C-LAB2020/wiki/Besoin-Client)
 
 * [User Stories](https://github.com/darrylbilongo/C-LAB2020/wiki/Users-Stories)
+
+* [Architecture et fonctionnalité et déploiement du site](https://github.com/darrylbilongo/C-LAB2020/wiki/Architecture-et-fonctionnalit%C3%A9-et-d%C3%A9ploiement-du-site)
+
+# Collaboration
+
+* [Github](https://github.com/darrylbilongo/C-LAB2020/wiki/Github)
+
+* [Trello](https://github.com/darrylbilongo/C-LAB2020/wiki/Trello)
+
+# Backend
+
+* [Comparaison et Technologies utilisées](https://github.com/darrylbilongo/C-LAB2020/wiki/Comparaison-et-Technologies-Utilis%C3%A9es)
+
+* [Documentation API](https://github.com/darrylbilongo/C-LAB2020/wiki/Documentation-API)
+
+* [Arborescence des fichiers](https://github.com/darrylbilongo/C-LAB2020/wiki/Arborescence-des-fichiers)
+
+* [Diagramme DB](https://github.com/darrylbilongo/C-LAB2020/wiki/Diagramme-DB)
+
+# Front-end
+
+* [Comparaison et Technologies utilisées](https://github.com/darrylbilongo/C-LAB2020/wiki/Comparaison-et-Technologies-Utilis%C3%A9es)
+
+*[Design site](https://github.com/darrylbilongo/C-LAB2020/wiki/Design-site)
+
+# Testing
+
+# [Sécurité](https://github.com/darrylbilongo/C-LAB2020/wiki/S%C3%A9curit%C3%A9)
+
+
+
