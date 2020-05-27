@@ -7,8 +7,8 @@ Lorsque l'inscription est finie, l'utilisateur doit-être redirigé vers la page
 >* Accéder au fonctionnalité du site
 >* Pouvoir définir son Mot de Passe 
   
-![image](https://user-images.githubusercontent.com/45404921/83055907-cae62980-a054-11ea-95e2-8043660029f8.png)
- 
+![image](https://user-images.githubusercontent.com/45404921/83074513-94b7a280-a072-11ea-87ba-38c3d0778052.png) 
+
 **2) En tant qu’utilisateur, je veux pouvoir rechercher facilement des créateurs suivant leur rôle.**
 > **Description :** Lorsqu'on clique sur le lien de catalogue une liste des utilisateurs doivent être fournies au client.
 > Utilisation d'un catalogue dans lequel l'utilisateur peut voir les différentes personnes avec qui il peut collaborer ( Les autres utilisateurs ).  
@@ -31,7 +31,7 @@ Les données de l'utilisateur affichées dans le catalogue seront le nom, préno
 >* Afficher catalogue
 >* Fonction Tri
 
-![image](https://user-images.githubusercontent.com/45404921/83056023-f8cb6e00-a054-11ea-8392-2ac7e5fb77a5.png)
+![image](https://user-images.githubusercontent.com/45404921/83074616-bfa1f680-a072-11ea-96ef-916a775a6b33.png)
 
 **3) En tant qu'utilisateur, je souhaite pouvoir accéder au profil de la personne qui m’intéresse lorsque je parcours le catalogue.**
 > **Description :** 
@@ -47,7 +47,19 @@ Adresse : GET /users/:id
 
 ![image](https://user-images.githubusercontent.com/45404921/83056075-113b8880-a055-11ea-8c91-28895b31c32a.png)
 
-**4) En tant qu'utilisateur j'aimerai pouvoir démarrer un chat avec un utilisateur avec lequel je souhaite collaborer afin de pouvoir rentrer en contact avec celui-ci.**  
+**4) En tant qu’utilisateur, j’aimerais pouvoir émettre un avis sur un autre utilisateur.**
+> **Description :** Les utilisateurs doivent pouvoir préciser s'ils ont travaillé avec un autre utilisateur ou non. Lorsqu'il y a eu une collaboration entre deux utilisateur, on ils peuvent laisser un avis sur leur profil. Si l’utilisateur n'a pas collaboré avec l'autre utilisateur, un petit message indiquant le nombre de personnes ayant collaboré avec le profil visité s'affiche.
+
+> **Critères de réussite :**
+>* Pouvoir choisir entre collaboration ou non
+>* Envoyer l'avis en backend
+>* Pouvoir laisser un avis
+>* Afficher le nombre de collaborateur avec un message d'alerte
+>* Ajouter en backend s'il y a eu collaboration
+
+![image](https://user-images.githubusercontent.com/45404921/83074825-1c051600-a073-11ea-99a7-4742d75d3b75.png)![image](https://user-images.githubusercontent.com/45404921/83074747-fd068400-a072-11ea-87c9-56cffe58d710.png)
+
+**5) En tant qu'utilisateur j'aimerai pouvoir démarrer un chat avec un utilisateur avec lequel je souhaite collaborer afin de pouvoir rentrer en contact avec celui-ci.**  
 > **Description :** L'utilisateur devra pouvoir envoyer des messages à un autre utilisateur dans le but de le contacter pour avoir plus d'informations sur l'utilisateur.  
 Il faudra implémenter un  chat ( ou messagerie ) avec un système de sockets ( Socket.io par exemple ) entre back-end en Node js et le front-end en React  
 Pour pouvoir garder un historique des conversations, chaque message devra être conservé en base de données dans une table "messages" faisant correspondre les differents messages aux ids des envoyeurs et des destinataires.   
@@ -59,7 +71,7 @@ Documentation de l'api : /api-docs/
 >* Garder les méssages des précedentes conversations en DB
 >* Méssagerie instantanée grace à Socket.io  
 
-**5) En tant qu'utilisateur, je souhaite avoir accès à mon profil, afin de voir mes informations.**
+**6) En tant qu'utilisateur, je souhaite avoir accès à mon profil, afin de voir mes informations.**
 > **Description :** Chaque utilisateur doit avoir sa page de profil et y voir ses informations. Tels que son nom, prénom, rôle, email et sa description. Le profil doit être accessible grâce à la barre de navigation.  
 Le page de profil doit afficher les informations de l'user grâce à l'id rentré en paramètre dans l'url. Donc il faut donc que lorsqu'on clique sur Profil dans navigation, l'id entré en paramètre soit celui de la personne connecté.  
 Grâce à cela on pourra utiliser le component profil pour la user stories du catalogue.
@@ -70,10 +82,10 @@ Grâce à cela on pourra utiliser le component profil pour la user stories du ca
 >* Information lié à l'id en paramètre url
 
 
-**6) En tant qu'utilisateur je voudrais pouvoir laisser un lien vers mes réseaux afin de montrer mon travail.** 
+**7) En tant qu'utilisateur je voudrais pouvoir laisser un lien vers mes réseaux afin de montrer mon travail.** 
 > **Description :** L'utilisateur doit pouvoir mettre en avant sur son profil, les liens vers ses réseaux tels qu'Instagram, Youtube et Twitter.
 
-**7) En tant qu'utilisateur, je veux avoir un site avec un design simple d'utilisation.**
+**8) En tant qu'utilisateur, je veux avoir un site avec un design simple d'utilisation.**
 > **Description :** Utilisation de CSS et de Bootstrap afin d’agencer les éléments de telles sortes que le site ait un design épuré mais tout en étant assez coloré. Les pages ne doivent contenir que des composants absolument nécessaires. REACT aide à la mise en place d’un site assez clair et simple d’utilisation grâce à un système basé sur des composants réutilisables. Le design du site doit faire comprendre clairement à l'utilisateur qu'il se trouve sur un site lié à la musique, notamment par l'image de fond, les couleurs utilisées et les options disponibles ( Onglet organisation de sessions, catalogue de musiciens etc...).
 
 > **Critères de réussite :**
@@ -82,28 +94,17 @@ Grâce à cela on pourra utiliser le component profil pour la user stories du ca
 >* Image de fond liée à la musique.
 >* Utilisation Bootstrap et CSS.
 
-**8) En tant qu’utilisateur, je veux pouvoir organiser une session avec d’autres artistes.**
+**9) En tant qu’utilisateur, je veux pouvoir organiser une session avec d’autres artistes.**
 
-**9) En tant qu’utilisateur, j’aimerais pouvoir définir un lieu de rencontre.**
+**10) En tant qu’utilisateur, j’aimerais pouvoir définir un lieu de rencontre.**
 
-**10) En tant qu’utilisateur, j’aimerais pouvoir contacter un service client afin d’aider à améliorer le site web**
+**11) En tant qu’utilisateur, j’aimerais pouvoir contacter un service client afin d’aider à améliorer le site web**
 
-**11) En tant qu’utilisateur, j’aimerais pouvoir envoyer un avertissement pour prévenir d’un problème lié à un utilisateur ou un bug de site.** 
+**12) En tant qu’utilisateur, j’aimerais pouvoir envoyer un avertissement pour prévenir d’un problème lié à un utilisateur ou un bug de site.** 
 
-**12) En tant qu’utilisateur, j’aimerais pouvoir importer mes démos**
+**13) En tant qu’utilisateur, j’aimerais pouvoir importer mes démos**
 
-**13) En tant qu’utilisateur j’aimerais pouvoir facilement partager l’appli web à mon réseau.**
-
-**14) En tant qu’utilisateur, j’aimerais pouvoir émettre un avis sur un autre utilisateur.**
-> **Description :** Les utilisateurs doivent pouvoir préciser s'ils ont travaillé avec un autre utilisateur ou non. Lorsqu'il y a eu une collaboration entre deux utilisateur, on ils peuvent laisser un avis sur leur profil. Si l’utilisateur n'a pas collaboré avec l'autre utilisateur, un petit message indiquant le nombre de personnes ayant collaboré avec le profil visité s'affiche.
-
-> **Critères de réussite :**
->* Pouvoir choisir entre collaboration ou non
->* Envoyer l'avis en backend
->* Pouvoir laisser un avis
->* Afficher le nombre de collaborateur avec un message d'alerte
->* Ajouter en backend s'il y a eu collaboration
-
+**14) En tant qu’utilisateur j’aimerais pouvoir facilement partager l’appli web à mon réseau.**
 
 **15) En tant qu’utilisateur, j’aimerais pouvoir émettre un avis sur un lieu.**
 
