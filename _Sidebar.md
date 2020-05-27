@@ -2,7 +2,7 @@
 
 * [Description du Projet](https://github.com/darrylbilongo/C-LAB2020/wiki/Description-du-Projet)
 
-* [Membres du groupe](https://github.com/darrylbilongo/C-LAB2020/wiki/Membres-du-groupe)
+* [Groupe](https://github.com/darrylbilongo/C-LAB2020/wiki/Groupe)
 
 * [Comparaison et Technologies utilisées](https://github.com/darrylbilongo/C-LAB2020/wiki/Comparaison-et-Technologies-Utilis%C3%A9es)
 
