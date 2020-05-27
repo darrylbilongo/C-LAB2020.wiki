@@ -1,5 +1,5 @@
 # Nom du projet: *C-Lab*
-![Page accueil clab](https://user-images.githubusercontent.com/45404921/83050136-61621d00-a04c-11ea-8c19-9eccceec716f.png)
+![image](https://user-images.githubusercontent.com/45404921/83074270-2c68c100-a072-11ea-8ee2-a3d86a74b00a.png)  
 ## Membres du groupe
 * [Azzouz Souhaib](mailto:s.azzouz@students.ephec.be)
 * [Bilongo Darryl](mailto:d.bilongo@students.ephec.be)
