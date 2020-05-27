@@ -1,2 +1,1 @@
-Schéma de la base de données en MySQL
-[Schéma](https://github.com/darrylbilongo/C-LAB2020/blob/master/Sch%C3%A9maDB-CLAB.pdf)
+![image](https://user-images.githubusercontent.com/45404921/83076562-13faa580-a076-11ea-901a-e9feaaedccfb.png)
