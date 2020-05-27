@@ -29,3 +29,7 @@ Nous avons décidé de nous lancer sur du mySQL :
 1. Nos données comporteront des liens logiques, il serait donc plus agréable de partir sur une base de données relationnelle.
 2. Nous ne devrons pas faire énormément de requêtes et vu la taille de l’application, partir sur du MongoDB pourrait nous rendre la tâche bien plus compliqué dans le futur.
 Nous savons certes que d’autre SGBDR libre existe tel que PostGreSQL qui est plus robuste et performant que mySQL. Cependant, l’application de demande pas énormément de travail et pour le peu qu’elle demande, nous ne nous voyons pas partir sur un SGBDR que nous ne connaissons pas.
+
+Pour tester le backend, nous avons décidé d'utiliser Insomnia. Cet outil, nous a permis de tester les différents route à la base de données.
+
+![image](https://user-images.githubusercontent.com/45404921/83074097-e4e23500-a071-11ea-86bf-3fbb9807d0cc.png)
