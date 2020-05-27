@@ -33,7 +33,7 @@ Trello a été pour nous un tableau où nous listions les différentes tâches q
 * Testing
 * User Storie - Done
 * Done
-* Bug **(Cette colonne, rarement utilisé, permettait en cas de problème immobilisant un membre du groupe, de prévenir le reste du groupe par l'envoi d'un mail de la tâche qui pose problème et qu'il fallait absolument la régler)**
+* Bug   _(Cette colonne, rarement utilisé, permettait en cas de problème immobilisant un membre du groupe, de prévenir le reste du groupe par l'envoi d'un mail de la tâche qui pose problème et qu'il fallait absolument la régler)_
 
 ![trello ](https://user-images.githubusercontent.com/45404921/83054349-92dde700-a052-11ea-8adb-35c79c299cc6.png)
 
