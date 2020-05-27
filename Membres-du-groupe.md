@@ -39,7 +39,8 @@ Trello a été pour nous un tableau où nous listions les différentes tâches q
 
 Nous avons également créé un chat sur discord nous permettant de nous parler en direct, faire des partages d'écrans et travailler ensemble durant ce projet.
 
-![discord](https://i1.pngguru.com/preview/976/183/728/numix-circle-for-windows-discord-icon-png-icon.jpg)
+![discord](https://i0.wp.com/appspourmac.com/wp-content/uploads/2017/12/Discord-Logo.png?fit=256%2C256&ssl=1)  
+
 Parfois une simple messagerie faisait l'affaire, c'est pourquoi nous discutions principalement sur Messenger. Etant une application que nous utilisons assez régulièrement, même sur smartphone, nous savions que nous pouvions parler dessus et recevoir en très peu de temps une réponse.
 
 ![Messenger](https://ps.w.org/facebook-messenger-customer-chat/assets/icon-256x256.png?rev=2283519)
