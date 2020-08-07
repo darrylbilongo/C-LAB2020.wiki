@@ -4,7 +4,7 @@
 
 * [Groupe](https://github.com/darrylbilongo/C-LAB2020/wiki/Groupe)
 
-* [Conclusions Personnelles]()
+* [Conclusions Personnelles](https://github.com/darrylbilongo/C-LAB2020/wiki/Conclusions-Personnelles)
 
 # Analyse
 
@@ -34,7 +34,7 @@
 
 * [Comparaison et Technologies utilisées](https://github.com/darrylbilongo/C-LAB2020/wiki/Comparaison-et-Technologies-Utilis%C3%A9es)
 
-*[Design site](https://github.com/darrylbilongo/C-LAB2020/wiki/Design-site)
+* [Design site](https://github.com/darrylbilongo/C-LAB2020/wiki/Design-site)
 
 # Testing
 
