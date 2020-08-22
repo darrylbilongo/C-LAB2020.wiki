@@ -7,7 +7,7 @@ Contact:
 
 Links:
 ======
-* [Site Web](http://51.178.40.150:3000/)
+* [Site Web](https://clab.be/)
 * [GitHub](https://github.com/darrylbilongo/C-LAB2020)
 * [Trello](https://trello.com/b/EB6IE7j5/c-lab)
 * [WIKI](https://github.com/darrylbilongo/C-LAB2020/wiki)
