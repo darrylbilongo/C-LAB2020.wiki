@@ -6,7 +6,7 @@
 
 * [Conclusions Personnelles](https://github.com/darrylbilongo/C-LAB2020/wiki/Conclusions-Personnelles)
 
-* [Bonus]()
+* [Bonus](https://github.com/darrylbilongo/C-LAB2020/wiki/Bonus-compl%C3%A9mentaires)
 
 # Analyse
 
@@ -38,7 +38,7 @@
 
 * [Design site](https://github.com/darrylbilongo/C-LAB2020/wiki/Design-site)
 
-# Testing
+# [Testing](https://github.com/darrylbilongo/C-LAB2020/wiki/Tests)
 
 # [Sécurité](https://github.com/darrylbilongo/C-LAB2020/wiki/S%C3%A9curit%C3%A9)
 
