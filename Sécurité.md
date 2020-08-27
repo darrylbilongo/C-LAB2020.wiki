@@ -23,9 +23,9 @@ Pour la sécurité, il nous a fallu énuméré les différents endroits où l'on
 >_source: [Wikipédia](https://fr.wikipedia.org/wiki/HyperText_Transfer_Protocol_Secure)_
 
 ### Mise en place:
-Lorsque nous avons utilisé les hébergeurs, notre site était sécurisé en SSL grâce à Lets Encrypt ce qui nous permettait d'avoir le protocole https
+Grâce à CPanel, nous avons pu mettre en place la sécurité lié à HTTPS avec Let's Encrypt pour avoir une sécurité SSL.  
 
-Cependant vu les nombreux bugs, nous avons eu du mal à implémenter à temps les certificats sur le vps et au jour du 27 mai 2020, les certificats n'ont pas été approuvés.
+La plus grosse difficulté lors de l'implémentation de cette sécurité, était de redirigé la page HTTP vers la page HTTPS. Notre site n'affichait plus les images dans le site en HTTP mais le site HTTPS était totalement fonctionnel.
 
 ## Logiciel
 ### Menaces
