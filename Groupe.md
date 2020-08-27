@@ -44,3 +44,8 @@ Nous avons également créé un chat sur discord nous permettant de nous parler 
 Parfois une simple messagerie faisait l'affaire, c'est pourquoi nous discutions principalement sur Messenger. Etant une application que nous utilisons assez régulièrement, même sur smartphone, nous savions que nous pouvions parler dessus et recevoir en très peu de temps une réponse.
 
 ![Messenger](https://ps.w.org/facebook-messenger-customer-chat/assets/icon-256x256.png?rev=2283519)
+
+Enfin, nous avons également décidé d'utiliser pour la seconde session "Clockify" afin de mesurer le temps passé sur le site.
+
+![Clockify](https://user-images.githubusercontent.com/45404921/91458163-7f2a6280-e885-11ea-955e-38ec33dc2d9d.png)
+
