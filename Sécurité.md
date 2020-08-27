@@ -68,3 +68,12 @@ L'endroit qu'il faut sécuriser au maximum. C'est dans cet endroit que nous réc
 Nous utilisons bcrypt et jwt 
 * jwt: Nous permets d'utiliser des tokens qui sont symboliquement des signatures numériques
 * bcrypt: Nous permet d'hasher les mots de passes selon un algorithme afin de les chiffrés mais est également une fonction adaptatives qui nous permets d’augmenter le nombre d'itérations pour la rendre plus lente pour mieux résisté. 
+
+##Sécurité à l'inscription
+Nous avons décidé de sécuriser tant que possible les données de nos utilisateurs. L'utilisateur est obligé de choisir un mot de passe contenant : 
+* Minimum 8 caractères
+* Minimum une majuscule
+* Minimum un chiffre
+Il doit de plus le confirmer afin d'être bien sûr de ne pas s'être trompé lors de l'encodage.
+On vérifie bien que l'adresse mail contient un arobase. 
+Des messages d'erreurs s'affichent si une (ou plusieurs) des conditions n'est pas respectée.
