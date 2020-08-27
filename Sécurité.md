@@ -52,16 +52,16 @@ Cependant vu les nombreux bugs, nous avons eu du mal à implémenter à temps le
 L'endroit qu'il faut sécuriser au maximum. C'est dans cet endroit que nous récupérons et stockons les infos personnel de nos utilisateurs et qui doivent être protégées.
 
 ### Menaces
-* Acces non autorisé
+* Accès non autorisé
 * Déni de service
 
 ### Risques
-* Données inaxesibles
-* Données corrompue
+* Données inaccessibles
+* Données corrompues
 * Données volées
 
 ### Solutions
-* isolation de l'accès à la db
+* isolation de l'accès à la DB
 * authentification forte
 
 ## Chiffrement des Mots de Passes
