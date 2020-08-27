@@ -11,3 +11,10 @@ Nous avons catégorisé nos heures dans différentes catégories :
 * Recherche: Heures liées aux recherches ou au formation
 * Secrétariat: Heures lié aux réunions entre le groupe pour parler du projet ou des rapports (WIKI)
 
+![project clock](https://user-images.githubusercontent.com/45404921/91502364-29c37500-e8c8-11ea-8d17-938d6a9fc792.png)
+
+
+Nous avons donc travailler à peu près 90h sur le projet.
+![clock](https://user-images.githubusercontent.com/45404921/91502298-fda7f400-e8c7-11ea-97e8-1b8ed94a258e.png)
+
+
