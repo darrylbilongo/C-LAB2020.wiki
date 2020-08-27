@@ -14,7 +14,7 @@
 
 * [User Stories](https://github.com/darrylbilongo/C-LAB2020/wiki/Users-Stories)
 
-* Architecture et fonctionnalité et déploiement du site  
+* Architecture, fonctionnalités et déploiement du site  
           1. [Fonctionnement du site](https://github.com/darrylbilongo/C-LAB2020/wiki/Architecture-et-fonctionnalit%C3%A9-et-d%C3%A9ploiement-du-site)  
           2. [Déploiement](https://github.com/darrylbilongo/C-LAB2020/wiki/D%C3%A9ploiement) 
 
