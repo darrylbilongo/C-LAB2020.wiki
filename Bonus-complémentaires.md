@@ -2,9 +2,9 @@
 ## EcoIndex
 
 Nous avons réfléchis à rendre notre site le plus Green possible et avons fait nos tests grâce à Ecoindex.fr pour valider notre site. 
-![image](https://user-images.githubusercontent.com/45404921/91455159-0aa1f480-e882-11ea-9f26-ce3ad54acd19.png)
+![Green IT](https://user-images.githubusercontent.com/45404921/91499473-c46c8580-e8c1-11ea-9b41-f2be53861ea1.png)
 
-Comme nous le voyons sur l'image ci-dessus, nous obtenons un score de 89,7/100 qui équivaut à un A, cela signifie que nous entrons dans les sites dit vert.
+Comme nous le voyons sur l'image ci-dessus, nous obtenons un score de 85,4/100 qui équivaut à un A, cela signifie que nous entrons dans les sites dit vert.
 
 ##  Quelles sont les moyens mis en place pour arriver à cette note ?
 
