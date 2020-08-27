@@ -77,3 +77,4 @@ Nous avons décidé de sécuriser tant que possible les données de nos utilisat
 Il doit de plus le confirmer afin d'être bien sûr de ne pas s'être trompé lors de l'encodage.
 On vérifie bien que l'adresse mail contient un arobase. 
 Des messages d'erreurs s'affichent si une (ou plusieurs) des conditions n'est pas respectée.
+![Inscription Erreur](https://user-images.githubusercontent.com/56070747/91495706-3ab9b980-e8bb-11ea-934e-5e341b02fb93.png)
