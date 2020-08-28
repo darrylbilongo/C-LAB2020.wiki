@@ -16,3 +16,5 @@
 ##  Posts
 
 ![posts](https://user-images.githubusercontent.com/45404921/91531043-6dd86900-e90c-11ea-99ea-f5e36c59bb2a.png)
+
+** Pour de nouvelles mise à jour, vous pouvez directement accéder à la documentation en [cliquant ici](https://darrylbilongo.site/clab/api-docs/)
